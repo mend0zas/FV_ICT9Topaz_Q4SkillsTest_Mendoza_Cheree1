@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Virtual Notebooks</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Skills Test</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     
     <style>
         body {
@@ -13,14 +13,22 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        #side-bar {
+        #sidebar {
             width: 200px;
             height: 100vh;
             background-color: #4b0082;
             padding: 20px;
         }
 
-        #side-bar a {
+        #sidebar h4 {
+            color: #e0b0ff;
+        }
+
+        #sidebar hr {
+            color: white;
+        }
+
+        #sidebar a {
             color: #e0b0ff;
             text-decoration: none;
             display: block;
@@ -28,16 +36,22 @@
             font-size: 15px;
         }
 
-        #side-bar a:hover {
-            color: white;
+
+        .active-link {
+            color: white !important;
+          font-weight: bold;
         }
 
-        #main-content {
+        .bye-button {
+            color: #ff69b4 ;
+        }
+
+        #content {
             flex: 1;
             padding: 40px;
         }
 
-        .subjects {
+        .card-box {
             background-color: white;
             border-radius: 15px;
             padding: 20px;
@@ -46,61 +60,76 @@
             border-bottom: 5px solid #8a2be2;
         }
 
-        h1 { color: #4b0082; margin-bottom: 5px; }
-        .sub-text { color: gray; font-size: 14px; margin-bottom: 25px; }
+     h1 { color: #4b0082; margin-bottom: 5px; }
+        .gray-text { color: gray; font-size: 14px; margin-bottom: 25px; }
     </style>
 </head>
 <body>
 
-    <div id="side-bar">
-        <h4 style="color: #e0b0ff;">9-TOPAZ</h4>
+    <div id="sidebar">
+        <h4>9-TOPAZ</h4>
         <hr>
-        <a href="#">Dashboard</a>
-        <a href="#" style="color: white; font-weight: bold;">Virtual Notebooks</a>
-        <a href="#">Tasks</a>
-        <a href="#">Profile</a>
-        <a href="index.html" style="color: #ff69b4;">Logout</a>
+        <a>Dashboard</a>
+        <a class="active">Virtual Notebooks</a>
+        <a>Tasks</a>
+        <a>Profile</a>
+        <a href="index.html" class="bye-button">Logout</a>
     </div>
 
-    <div id="main-content">
-        <h1>NOTEBOOKS</h1> <p class="sub-text">Select a subject to view your notes.</p> <div class="row">
+    <div id="content">
+        <h1>NOTEBOOKS</h1> 
+        <p class="gray-text">Select a subject to view your notes.</p> 
+
+        <div class="row">
             <div class="col-md-4">
-                <div class="subjects">
-                    <h3>Filipino</h3>
+              <div class="card-box">
+                   <h3>Filipino</h3>
                     <p>9-Topaz 2025-2026</p>
-                    <p><b>Teacher: Ms. Francisco</b></p>
+                 <p><b>Teacher: Ms. Francisco</b></p>
+                </div>
+       </div>
+
+            <div class="col-md-4">
+         <div class="card-box">
+             <h3>English</h3>
+          <p>9-Topaz 2025-2026</p>
+            <p><b>Teacher: Ms. Avila</b></p>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="subjects">
-                    <h3>English</h3>
+                <div class="card-box">
+                <h3>Math</h3>
                     <p>9-Topaz 2025-2026</p>
-                    <p><b>Teacher: Ms. Avila</b></p>
+                    <p><b>Teacher: Mr. Ramos 😎</b></p>
                 </div>
             </div>
 
             <div class="col-md-4">
-                <div class="subjects">
-                    <h3>Math</h3>
-                    <p>9-Topaz 2025-2026</p>
-                    <p><b>Teacher: Mr. Ramos😎😎😎😎😎<b></p>
-                </div>
-            </div>
-        </div>
-
-            <div class="col-md-4">
-                <div class="subjects">
-                    <h3>TLE</h3>
+                <div class="card-box">
+                  <h3>TLE</h3>
                     <p>9-Topaz 2025-2026</p>
                     <p><b>Teacher: Ms. Del Barrio 🥰</b></p>
                 </div>
-            </div>
+        </div>
 
-
+            <div class="col-md-4">
+                <div class="card-box">
+                  <h3>Science</h3>
+                  <p>9-Topaz 2025-2026</p>
+                 <p><b>Teacher: Ms Talavera</b></p>
                 </div>
             </div>
-    </script>
+
+            <div class="col-md-4">
+            <div class="card-box">
+                    <h3>Social Studies</h3>
+                  <p>9-Topaz 2025-2026</p>
+                    <p><b>Teacher: Sir Reynoso</b></p>
+                </div>
+            </div>
+   </div> 
+ </div>
 
 </body>
 </html>
